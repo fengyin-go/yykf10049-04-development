@@ -1,0 +1,3 @@
+# 测试运行时由 esbuild 生成的打包产物，不入库
+scripts/bundled/
+dist/
